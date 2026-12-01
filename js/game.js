@@ -15,7 +15,7 @@ const DRINK_ICONS = {
 };
 
 let queue = [];
-let customerNo = 100;
+let customerNo = 10;
 let served = 0;
 let gameOver = false;
 let totalWait = 0;
@@ -51,6 +51,11 @@ function enqueue() {
     return;
   }
 
+  if (served + queue.length >= TARGET) {
+    showMessage("You've added all " + TARGET + " customers for this shift.", "error");
+    return;
+  }
+
   customerNo++;   
   const customer = {
     number: customerNo,
@@ -67,7 +72,11 @@ function enqueue() {
       counterStart = Date.now();
     }
     
-    showMessage(customer.name + " (#" + customer.number + ") joined the line.", "");
+    if (served + queue.length >= TARGET) {
+      showMessage(customer.name + " (#" + customer.number + ") joined the line. All " + TARGET + " customers have been added.", "success");
+    } else {
+      showMessage(customer.name + " (#" + customer.number + ") joined the line.", "");
+    }
     render();
 
 }
@@ -142,7 +151,7 @@ function checkWin() {
 // Start over
 function reset() {
   queue = [];
-  customerNo = 100;
+  customerNo = 10;
   served = 0;
   gameOver = false;
   totalWait = 0;
@@ -258,6 +267,10 @@ function renderStats() {
   $("#waitingCount").text(queue.length);
   $("#servedCount").text(served);
   $("#totalServed").text(served);
+  const customerLimitReached = served + queue.length >= TARGET;
+  $("#addBtn")
+    .prop("disabled", gameOver || customerLimitReached)
+    .toggleClass("limit-reached", customerLimitReached);
 
   const left = TARGET - served;
   if (left > 0) {
