@@ -9,7 +9,7 @@ CC104 – Data Structures and Algorithms | Course Term Project
 - Dominic M. Perez
 
 ## Game Objective
-Customers line up at a café counter and must be served in the order they arrived (first in, first served). The player serves each customer by clicking the drink they ordered. Serve *10 customers* to win the shift.
+Customers line up at a café counter and must be served in the order they arrived (first come, first served). The player serves each customer by clicking the drink they ordered. Serve *10 customers* to win the shift.
 
 ## Features
 - Start screen with how-to-play instructions (Step 1-3)
@@ -23,7 +23,7 @@ Customers line up at a café counter and must be served in the order they arrive
 ## How to Play
 1. Click *Click to start* on the start screen.
 2. Click *Add customer* to add a customer to the waiting line. Each customer gets a unique ticket number, a name, and a random drink order.
-3. The customer at the front of the line is at the counter. Their order is shown in the bubble.
+3. The customer at the front of the line is at the counter. Their order is shown below in the box.
 4. Click the drink button that matches the order (*Oat latte*, *Cappuccino*, or *Matcha*).
    - Correct drink: the customer is served and leaves the line.
    - Wrong drink: an error message is shown and the customer stays.
@@ -76,14 +76,14 @@ HTML, CSS, Bootstrap (layout only), JavaScript, jQuery. No backend, database, or
 ## Screenshots
 (Add screenshots here: start screen, gameplay, wrong drink message, win popup)
 
-Start Screen
-![Start Screen](assets/screenshots/image.png)
+# Start screen
+![start up page](/assets/screenshots/image.png)
 
-Gameplay 
-![Gameplay](assets/screenshots/image-1.png)
+# gameplay
+![gameplay](/assets/screenshots/image-1.png)
 
-Wrong Drink
-![wrong drink](assets/screenshots/image-2.png)
+# wrong drink message
+![mistakes](/assets/screenshots/image-2.png)
 
-Win popup
-![winpopup](assets/screenshots/image-3.png)
+# win popup
+![result of the game](/assets/screenshots/image-3.png)
