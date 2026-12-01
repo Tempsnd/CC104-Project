@@ -75,3 +75,15 @@ HTML, CSS, Bootstrap (layout only), JavaScript, jQuery. No backend, database, or
 
 ## Screenshots
 (Add screenshots here: start screen, gameplay, wrong drink message, win popup)
+
+Start Screen
+![Start Screen](assets/screenshots/image.png)
+
+Gameplay 
+![Gameplay](assets/screenshots/image-1.png)
+
+Wrong Drink
+![wrong drink](assets/screenshots/image-2.png)
+
+Win popup
+![winpopup](assets/screenshots/image-3.png)

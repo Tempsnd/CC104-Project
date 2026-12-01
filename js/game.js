@@ -1,3 +1,4 @@
+// rhamz part
 const TARGET = 10; 
 
 const NAMES  = ["Maya", "Theo", "June", "Noah", "Ava", "Liam", "Zoe", "Ben", "Isla", "Leo"];
@@ -82,6 +83,8 @@ function peek() {
   return queue[0];
 }
 
+// darwin part
+
 // Player clicked a drink button
 function serveDrink(drink) {
   if (gameOver) {
@@ -134,6 +137,8 @@ function checkWin() {
   }
 }
 
+
+
 // Start over
 function reset() {
   queue = [];
@@ -156,6 +161,8 @@ function formatTime(seconds) {
   const s = seconds % 60;
   return m + "m " + s + "s";
 }
+
+// david
 
 // ===== SCREEN UPDATES =====
 
@@ -199,6 +206,9 @@ function renderCounter() {
     $(".customer-focus, .order-bubble, .ticket-badge").addClass("empty");
   }
 }
+
+// dominic
+
 // Customer Preview
 function renderUpNext() {
   const next = queue[1];
@@ -275,7 +285,6 @@ function updateTimer() {
     $("#waitTimer").text("");
   }
 }
-
 
 
 // ===== START =====
