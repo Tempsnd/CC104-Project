@@ -1,4 +1,4 @@
-// rhamz part
+// darwin part
 const TARGET = 10; 
 
 const NAMES  = ["Maya", "Theo", "June", "Noah", "Ava", "Liam", "Zoe", "Ben", "Isla", "Leo"];
@@ -92,15 +92,10 @@ function peek() {
   return queue[0];
 }
 
-// darwin part
+// rhamz part
 
 // Player clicked a drink button
 function serveDrink(drink) {
-  if (gameOver) {
-    showMessage("Shift complete! Click Reset to play again.", "success");
-    return;
-  }
-
   const front = peek();
 
   // can't serve an empty queue
@@ -130,7 +125,7 @@ function serveDrink(drink) {
   render();
 }
 
-// Check if the player served 10 customers
+// Cehck if the player served 10 customers
 function checkWin() {
   if (served >= TARGET) {
     gameOver = true;
